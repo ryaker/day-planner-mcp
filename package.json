@@ -1,0 +1,30 @@
+{
+  "name": "day-planner-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that orchestrates Gmail, Calendar, and Drive into an interactive daily planner UI",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "INPUT=mcp-app.html vite build && tsc",
+    "build:ui": "INPUT=mcp-app.html vite build",
+    "build:server": "tsc",
+    "serve": "npx tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.2.2",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@types/cors": "^2.8.19",
+    "cors": "^2.8.6",
+    "express": "^4.18.2",
+    "vite": "^7.3.1",
+    "vite-plugin-singlefile": "^2.3.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.2"
+  }
+}
